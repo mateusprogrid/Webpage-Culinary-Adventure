@@ -1,34 +1,44 @@
-# Sabor de Viagem | Receita em HTML5
+<div align="center">
 
-Este repositório traz um exemplo prático de **HTML5 avançado**, explorando a criação de uma página temática de culinária global.  
-O projeto “**Sabor de Viagem**” apresenta a receita tailandesa **Tom Yum Goong**, aplicando recursos semânticos e variados elementos HTML.
+# Culinary Adventure
+
+**A recipe page for Tom Yum Goong, written in plain semantic HTML5.**
+
+<img src="https://img.shields.io/badge/HTML5-011356?style=flat-square&logo=html5&logoColor=16E6FF" alt="HTML5">
+
+<br>
+
+<img src="./preview.png" width="620" alt="Recipe page with ingredients, steps, cooking tips and a photo of the soup">
+
+</div>
+
+## About
+
+A college exercise on HTML structure. The page presents a Thai soup recipe using only HTML, with no CSS or JavaScript.
+
+## What it covers
+
+| Element | Use on the page |
+| --- | --- |
+| `h1` to `h3` | Heading hierarchy |
+| `blockquote`, `q`, `footer` | Chef quote with its source |
+| `ul`, `ol` | Ingredients and preparation steps |
+| `table`, `caption`, `th`, `colspan` | Recipe details |
+| `img` with `alt` | Photo with a text alternative |
+| `meta description`, `lang` | Page description and language |
+
+## View the page
+
+```bash
+git clone https://github.com/mateusprogrid/webpage-culinary-adventure.git
+```
+
+Open [`web.html`](./web.html) in a browser. The photo is loaded from the web, and the content is in Portuguese.
 
 ---
 
-## 🚀 Objetivo
+<div align="center">
 
-Demonstrar como estruturar páginas ricas em conteúdo usando **HTML5** de forma semântica, acessível e organizada.  
-Este exemplo vai além da estrutura básica, incorporando listas, tabelas, blockquotes, citações e boas práticas de marcação.
+Built by **Mateus Melo** · [Portfolio](https://hub.mateusmelo.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/mateus-melo-746818364/) · [GitHub](https://github.com/mateusprogrid)
 
----
-
-## 📖 Recursos demonstrados
-
-- **Estrutura HTML5 correta** (`<!DOCTYPE html>`, `lang`, `meta charset`, `meta description`, `title`).  
-- **Hierarquia de títulos** (`h1`, `h2`, `h3`) para organizar conteúdos.  
-- **Uso de citações**:
-  - `<blockquote>` com `<q>` e `<footer>` para referência de autor.  
-- **Listas**:
-  - `ul` para ingredientes.  
-  - `ol` para modo de preparo.  
-  - `sup` e `sub` para dicas específicas.  
-- **Tabelas**:
-  - `caption`, `th`, `td`, `colspan` para organizar informações da receita.  
-- **Imagens** com `alt` descritivo e boas práticas para acessibilidade.  
-- **Ênfase semântica**: `<em>`, `<strong>` e marcações textuais.
-
-## Como visualizar
-
-Abra [web.html](./web.html) em um navegador após baixar o repositório. Mantenha os arquivos de mídia e estilos nas pastas originais.
-
-A página apresenta a receita de Tom Yum Goong.
+</div>
