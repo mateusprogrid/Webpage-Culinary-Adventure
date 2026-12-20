@@ -1,4 +1,4 @@
-# HTML Avançado Módulo 2: Sabor de Viagem 🌍🍲
+# Sabor de Viagem | Receita em HTML5
 
 Este repositório traz um exemplo prático de **HTML5 avançado**, explorando a criação de uma página temática de culinária global.  
 O projeto “**Sabor de Viagem**” apresenta a receita tailandesa **Tom Yum Goong**, aplicando recursos semânticos e variados elementos HTML.
@@ -26,3 +26,9 @@ Este exemplo vai além da estrutura básica, incorporando listas, tabelas, block
   - `caption`, `th`, `td`, `colspan` para organizar informações da receita.  
 - **Imagens** com `alt` descritivo e boas práticas para acessibilidade.  
 - **Ênfase semântica**: `<em>`, `<strong>` e marcações textuais.
+
+## Como visualizar
+
+Abra [web.html](./web.html) em um navegador após baixar o repositório. Mantenha os arquivos de mídia e estilos nas pastas originais.
+
+A página apresenta a receita de Tom Yum Goong.
